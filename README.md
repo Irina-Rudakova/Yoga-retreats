@@ -2,4 +2,4 @@
 
 ## Результат вы можете посмотреть тут
 
-[Кликни сюда для просмотра ризультата](https://irina-rudakova.github.io/Yoga-retreats/)
+[Кликни сюда для просмотра результата](https://irina-rudakova.github.io/Yoga-retreats/)
